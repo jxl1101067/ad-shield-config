@@ -7,16 +7,6 @@
             "summary": "说好一起到白头，你却偷偷焗了油",
             "extra": "提醒方式：每次打开都提醒",
             "configId": "ann-mxjaxp79-6486"
-        },
-        {
-            "id": "1797012557795-8608",
-            "publishedAt": 1797012557795,
-            "title": "测试2",
-            "summary": "说好一起到白头，你却偷偷焗了油",
-            "extra": "提醒方式：每次打开都提醒",
-            "enabled": false,
-            "status": "superseded",
-            "configId": "ann-mxjavklf-1033"
         }
     ]
 }
