@@ -6,6 +6,8 @@
             "title": "测试",
             "summary": "人生建议，养一只可爱的我•ू(ᵒ̴̶̷ωᵒ̴̶̷*•ू) ​ )੭ु⁾",
             "extra": "提醒方式：每次打开都提醒",
+            "enabled": false,
+            "status": "withdrawn",
             "configId": "ann-mxj9cw6r-4312"
         }
     ]
