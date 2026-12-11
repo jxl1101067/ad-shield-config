@@ -27,16 +27,6 @@
             "enabled": false,
             "status": "superseded",
             "configId": "26"
-        },
-        {
-            "id": "1797015807378-1111",
-            "publishedAt": 1797015807378,
-            "title": "1.0.22（23）",
-            "summary": "无",
-            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jd1mfpe\n提醒方式：每次打开都提醒",
-            "enabled": false,
-            "status": "superseded",
-            "configId": "23"
         }
     ]
 }
