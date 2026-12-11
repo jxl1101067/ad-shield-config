@@ -1,46 +1,66 @@
 {
     "items": [
         {
+            "id": "1797010361244-6076",
+            "publishedAt": 1797010361244,
+            "title": "1.0.9（6）",
+            "summary": "无",
+            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：每次打开都提醒\n强制更新",
+            "configId": "6"
+        },
+        {
             "id": "1797007040657-1311",
             "publishedAt": 1797007040657,
             "title": "1.0.6（5）",
             "summary": "无",
-            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：每次打开都提醒\n强制更新"
+            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：每次打开都提醒\n强制更新",
+            "enabled": false,
+            "status": "superseded"
         },
         {
             "id": "1797006922619-7822",
             "publishedAt": 1797006922619,
             "title": "1.0.5（5）",
             "summary": "无",
-            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：仅提醒一次"
+            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：仅提醒一次",
+            "enabled": false,
+            "status": "superseded"
         },
         {
             "id": "1797006399801-3736",
             "publishedAt": 1797006399801,
             "title": "1.0.4（5）",
             "summary": "无",
-            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：仅提醒一次"
+            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：仅提醒一次",
+            "enabled": false,
+            "status": "superseded"
         },
         {
             "id": "1797006138718-2335",
             "publishedAt": 1797006138718,
             "title": "1.0.4（5）",
             "summary": "无",
-            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：仅提醒一次"
+            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：仅提醒一次",
+            "enabled": false,
+            "status": "superseded"
         },
         {
             "id": "1797006123667-9364",
             "publishedAt": 1797006123667,
             "title": "1.0.4（5）",
             "summary": "无",
-            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：仅提醒一次"
+            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：仅提醒一次",
+            "enabled": false,
+            "status": "superseded"
         },
         {
             "id": "1797002297765-8341",
             "publishedAt": 1797002297766,
             "title": "1.0.2（3）",
             "summary": "无",
-            "extra": "下载链接：https://wwats.lanzoum.com/i3Wfo4jd4x8h"
+            "extra": "下载链接：https://wwats.lanzoum.com/i3Wfo4jd4x8h",
+            "enabled": false,
+            "status": "superseded"
         }
     ]
 }
