@@ -1,11 +1,21 @@
 {
     "items": [
         {
+            "id": "1797014000041-8581",
+            "publishedAt": 1797014000041,
+            "title": "1.0.9（10）",
+            "summary": "无",
+            "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：每次打开都提醒",
+            "configId": "10"
+        },
+        {
             "id": "1797012177960-9738",
             "publishedAt": 1797012177960,
             "title": "1.0.7（8）",
             "summary": "无",
             "extra": "下载链接：https://wwats.lanzoum.com/ijMyQ4jdmfpe\n提醒方式：每次打开都提醒",
+            "enabled": false,
+            "status": "superseded",
             "configId": "8"
         },
         {
